@@ -2,7 +2,7 @@
 
 **A curated list of awesome Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else.**
 
-[![Links: 46](https://img.shields.io/badge/links-46-blue.svg)](#contents)
+[![Links: 57](https://img.shields.io/badge/links-57-blue.svg)](#contents)
 [![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs)
 [![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -21,6 +21,8 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 - [APIs and HTTP](#apis-and-http)
 - [Queues and Real-Time](#queues-and-real-time)
 - [Search](#search)
+- [Files, Images and PDFs](#files-images-and-pdfs)
+- [Payments and Billing](#payments-and-billing)
 
 ## Admin Panels
 
@@ -88,6 +90,25 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 - [Laravel Scout](https://github.com/laravel/scout) - Full-text search for Eloquent with Algolia, Meilisearch, Typesense or the database.
 - [Meilisearch](https://github.com/meilisearch/meilisearch) - Fast open-source search engine with a first-party Scout driver.
 - [Typesense](https://github.com/typesense/typesense) - Open-source, typo-tolerant search engine supported by Scout.
+
+## Files, Images and PDFs
+
+- [Browsershot](https://github.com/spatie/browsershot) - Convert web pages to images or PDFs with headless Chrome.
+- [Flysystem](https://github.com/thephpleague/flysystem) - Filesystem abstraction behind Laravel's Storage facade, for S3 and more.
+- [Intervention Image](https://github.com/Intervention/image) - Resize, crop and convert images with GD or Imagick.
+- [Laravel DomPDF](https://github.com/barryvdh/laravel-dompdf) - Create PDFs from Blade views, works on shared hosting.
+- [Laravel Image Optimizer](https://github.com/spatie/laravel-image-optimizer) - Optimise PNG, JPG, SVG and GIF files with common binaries.
+- [Laravel Medialibrary](https://github.com/spatie/laravel-medialibrary) - Attach files to models, with conversions and responsive images.
+- [Laravel PDF](https://github.com/spatie/laravel-pdf) - Create PDFs from Blade views using modern CSS.
+
+## Payments and Billing
+
+For selling to customers abroad. For payments inside Pakistan, see [Pakistan Payment Gateways](#pakistan-payment-gateways).
+
+- [Brick Money](https://github.com/brick/money) - Money and currency calculations with exact decimals.
+- [Laravel Cashier Paddle](https://github.com/laravel/cashier-paddle) - Subscription billing with Paddle as the merchant of record.
+- [Laravel Cashier Stripe](https://github.com/laravel/cashier-stripe) - Subscription billing, invoices and checkout with Stripe.
+- [Money PHP](https://github.com/moneyphp/money) - Fowler's Money pattern for PHP, avoids floating point errors.
 
 
 ## Contributing
