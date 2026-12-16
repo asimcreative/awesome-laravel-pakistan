@@ -2,7 +2,7 @@
 
 **A curated list of awesome Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else.**
 
-[![Links: 57](https://img.shields.io/badge/links-57-blue.svg)](#contents)
+[![Links: 68](https://img.shields.io/badge/links-68-blue.svg)](#contents)
 [![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs)
 [![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -23,6 +23,9 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 - [Search](#search)
 - [Files, Images and PDFs](#files-images-and-pdfs)
 - [Payments and Billing](#payments-and-billing)
+- [SEO](#seo)
+- [Security](#security)
+- [Localization](#localization)
 
 ## Admin Panels
 
@@ -109,6 +112,26 @@ For selling to customers abroad. For payments inside Pakistan, see [Pakistan Pay
 - [Laravel Cashier Paddle](https://github.com/laravel/cashier-paddle) - Subscription billing with Paddle as the merchant of record.
 - [Laravel Cashier Stripe](https://github.com/laravel/cashier-stripe) - Subscription billing, invoices and checkout with Stripe.
 - [Money PHP](https://github.com/moneyphp/money) - Fowler's Money pattern for PHP, avoids floating point errors.
+
+## SEO
+
+- [Laravel Feed](https://github.com/spatie/laravel-feed) - RSS and Atom feeds for your models.
+- [Laravel Sitemap](https://github.com/spatie/laravel-sitemap) - Build XML sitemaps manually or by crawling your site.
+- [Schema.org](https://github.com/spatie/schema-org) - Fluent builder for Schema.org JSON-LD structured data.
+- [SEOTools](https://github.com/artesaos/seotools) - Meta tags, Open Graph, Twitter cards and JSON-LD helpers.
+
+## Security
+
+- [Laravel CSP](https://github.com/spatie/laravel-csp) - Content Security Policy headers with nonces for inline scripts.
+- [Laravel Honeypot](https://github.com/spatie/laravel-honeypot) - Stop spam form submissions without a captcha.
+- [Roave Security Advisories](https://github.com/Roave/SecurityAdvisories) - Prevents installing Composer packages with known vulnerabilities.
+
+## Localization
+
+- [Carbon](https://github.com/briannesbitt/Carbon) - Date and time library behind Laravel, with Urdu translations for diffForHumans.
+- [Laravel Lang](https://github.com/Laravel-Lang/lang) - Community translations of Laravel's validation, auth and pagination messages.
+- [Laravel Localization](https://github.com/mcamara/laravel-localization) - Locale prefixes in URLs, browser detection and translated routes.
+- [Laravel Translatable](https://github.com/spatie/laravel-translatable) - Store model translations, such as English and Urdu, as JSON.
 
 
 ## Contributing
