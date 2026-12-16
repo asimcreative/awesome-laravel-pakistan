@@ -2,7 +2,7 @@
 
 **A curated list of awesome Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else.**
 
-[![Links: 125](https://img.shields.io/badge/links-125-blue.svg)](#contents)
+[![Links: 143](https://img.shields.io/badge/links-143-blue.svg)](#contents)
 [![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs)
 [![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -35,6 +35,11 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 - [Deployment and Hosting](#deployment-and-hosting)
 - [Made in Pakistan](#made-in-pakistan)
 - [Pakistan Payment Gateways](#pakistan-payment-gateways)
+- [Learning Resources](#learning-resources)
+  - [Official and Reference](#official-and-reference)
+  - [Courses and Videos](#courses-and-videos)
+  - [Blogs and News](#blogs-and-news)
+  - [Learning in Pakistan](#learning-in-pakistan)
 
 ## Admin Panels
 
@@ -229,6 +234,38 @@ Integrate through each provider's official merchant API and sandbox. Always read
 - [JazzCash](https://www.jazzcash.com.pk) - Mobile wallet and payment gateway with a sandbox for developers.
 - [Raast](https://www.sbp.org.pk/dfs/Raast.html) - State Bank of Pakistan's instant payment system, useful background for bank transfers.
 - [Safepay](https://getsafepay.pk) - Pakistani payment gateway for card payments with developer APIs.
+
+## Learning Resources
+
+### Official and Reference
+
+- [Laravel Documentation](https://laravel.com/docs) - Official documentation for every Laravel version, the best place to start.
+- [Laravel YouTube Channel](https://www.youtube.com/laravelphp) - Official videos, release walkthroughs and Laracon talks.
+- [PHP Manual](https://www.php.net/manual/en/) - Official PHP language and function reference.
+- [PHP The Right Way](https://phptherightway.com) - Community guide to modern PHP practices and standards.
+
+### Courses and Videos
+
+- [Codecourse](https://codecourse.com) - Project-based courses on Laravel, Livewire and Inertia.
+- [CodeWithHarry](https://www.codewithharry.com) - Free web development courses in Hindi, easy to follow for Urdu speakers.
+- [Laracasts](https://laracasts.com) - Video courses on Laravel, PHP, testing and JavaScript, with many free series.
+- [Laravel Daily](https://laraveldaily.com) - Practical tutorials, courses and code reviews from Povilas Korop.
+
+### Blogs and News
+
+- [Freek.dev](https://freek.dev) - Blog and newsletter by Freek Van der Herten of Spatie.
+- [Laravel News](https://laravel-news.com) - News, tutorials, package announcements and a weekly newsletter.
+- [Spatie Open Source](https://spatie.be/open-source) - Catalogue of Spatie packages with full documentation.
+- [Stitcher.io](https://stitcher.io) - Brent Roose's blog about modern PHP features.
+- [Tighten Insights](https://tighten.com/insights/) - Articles on Laravel, testing and team practices from Tighten.
+
+### Learning in Pakistan
+
+- [DigiSkills.pk](https://digiskills.pk) - Free online training in freelancing and digital skills, backed by the government.
+- [Freelancing Guide Pakistan](https://github.com/asimcreative/freelancing-guide-pakistan) - Profiles, proposals, pricing and payments for Pakistani developers.
+- [Laravel Interview Guide](https://github.com/asimcreative/laravel-interview-guide) - Laravel and PHP interview questions with answers, junior to lead.
+- [NAVTTC](https://navttc.gov.pk) - National vocational and technical training programmes, including IT courses.
+- [Virtual University of Pakistan](https://www.vu.edu.pk) - Online public university with computer science programmes and free lectures.
 
 
 ## Contributing
