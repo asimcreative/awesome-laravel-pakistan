@@ -1,0 +1,30 @@
+{
+  "name": "awesome-laravel-pakistan",
+  "version": "1.0.0",
+  "description": "A curated list of Laravel packages, tools, learning resources and Pakistani developer communities, payment gateways and local packages for Laravel developers in Pakistan.",
+  "private": true,
+  "type": "module",
+  "author": "Muhammad Asim Saleem (https://www.asimsaleem.dev)",
+  "license": "MIT",
+  "homepage": "https://github.com/asimcreative/awesome-laravel-pakistan#readme",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/asimcreative/awesome-laravel-pakistan.git"
+  },
+  "keywords": [
+    "awesome",
+    "awesome-list",
+    "laravel",
+    "php",
+    "laravel-packages",
+    "pakistan",
+    "resources"
+  ],
+  "scripts": {
+    "lint": "node scripts/check.mjs",
+    "test": "node --test && node scripts/check.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
