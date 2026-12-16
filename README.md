@@ -2,7 +2,7 @@
 
 **A curated list of awesome Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else.**
 
-[![Links: 97](https://img.shields.io/badge/links-97-blue.svg)](#contents)
+[![Links: 115](https://img.shields.io/badge/links-115-blue.svg)](#contents)
 [![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs)
 [![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -31,6 +31,8 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 - [Debugging and Monitoring](#debugging-and-monitoring)
 - [Performance](#performance)
 - [Utilities](#utilities)
+- [Local Development](#local-development)
+- [Deployment and Hosting](#deployment-and-hosting)
 
 ## Admin Panels
 
@@ -181,6 +183,30 @@ For selling to customers abroad. For payments inside Pakistan, see [Pakistan Pay
 - [Laravel Pennant](https://github.com/laravel/pennant) - Feature flags for gradual rollouts and A/B tests.
 - [Laravel Prompts](https://github.com/laravel/prompts) - Beautiful, user-friendly forms for Artisan commands.
 - [Laravel Schedule Monitor](https://github.com/spatie/laravel-schedule-monitor) - Know when scheduled tasks fail or do not run.
+
+## Local Development
+
+- [DBngin](https://dbngin.com) - Free database version manager for MySQL, PostgreSQL and Redis.
+- [HeidiSQL](https://www.heidisql.com) - Free MySQL and MariaDB client for Windows, bundled with Laragon.
+- [Laragon](https://laragon.org) - Fast local development environment for Windows, very popular in Pakistan.
+- [Laravel Herd](https://herd.laravel.com) - Official one-click PHP and Laravel environment for macOS and Windows.
+- [Laravel IDE Helper](https://github.com/barryvdh/laravel-ide-helper) - Better autocompletion for facades, models and the container.
+- [Laravel Idea](https://laravel-idea.com) - Paid PhpStorm plugin with code completion and generators for Laravel.
+- [Laravel Sail](https://github.com/laravel/sail) - Docker development environment with a simple command-line interface.
+- [Laravel Valet](https://github.com/laravel/valet) - Minimal development environment for macOS.
+- [Laravel VS Code Extension](https://marketplace.visualstudio.com/items?itemName=laravel.vscode-laravel) - Official VS Code extension with autocompletion and navigation.
+- [TablePlus](https://tableplus.com) - Native database GUI for MySQL, PostgreSQL, SQLite and Redis.
+- [Tinkerwell](https://tinkerwell.app) - Code runner for trying snippets inside local and remote Laravel apps.
+
+## Deployment and Hosting
+
+- [Coolify](https://coolify.io) - Open-source, self-hosted platform for deploying apps on your own VPS.
+- [Deployer](https://deployer.org) - Zero-downtime deployment tool with a ready Laravel recipe.
+- [Laravel Cloud](https://laravel.com/cloud) - Official fully managed hosting platform for Laravel apps.
+- [Laravel Envoy](https://github.com/laravel/envoy) - Run deployment tasks on remote servers with Blade-style syntax.
+- [Laravel Forge](https://laravel.com/forge) - Server provisioning and push-to-deploy on your own cloud servers.
+- [Laravel Vapor](https://vapor.laravel.com) - Serverless deployment platform on AWS Lambda.
+- [Ploi](https://ploi.io) - Server management and deployments, an alternative to Forge.
 
 
 ## Contributing
