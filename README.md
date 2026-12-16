@@ -2,7 +2,7 @@
 
 **A curated list of awesome Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else.**
 
-[![Links: 80](https://img.shields.io/badge/links-80-blue.svg)](#contents)
+[![Links: 97](https://img.shields.io/badge/links-97-blue.svg)](#contents)
 [![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs)
 [![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -28,6 +28,9 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 - [Localization](#localization)
 - [Testing](#testing)
 - [Code Quality](#code-quality)
+- [Debugging and Monitoring](#debugging-and-monitoring)
+- [Performance](#performance)
+- [Utilities](#utilities)
 
 ## Admin Panels
 
@@ -152,6 +155,32 @@ For selling to customers abroad. For payments inside Pakistan, see [Pakistan Pay
 - [Laravel Shift](https://laravelshift.com) - Paid service that automates upgrades between Laravel versions.
 - [PHP Insights](https://github.com/nunomaduro/phpinsights) - Code quality, complexity, architecture and style checks in the terminal.
 - [Rector Laravel](https://github.com/driftingly/rector-laravel) - Rector rules for automated Laravel upgrades and refactoring.
+
+## Debugging and Monitoring
+
+- [Clockwork](https://github.com/itsgoingd/clockwork) - Browser dev tools for requests, queries, events and a timeline.
+- [Flare](https://flareapp.io) - Error tracking for Laravel from the makers of Ignition.
+- [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar) - Debug toolbar with queries, views, routes and timing.
+- [Laravel Health](https://github.com/spatie/laravel-health) - Monitor disk space, database, queues, scheduler and more.
+- [Laravel Nightwatch](https://laravel.com/nightwatch) - Official hosted monitoring for requests, jobs, exceptions and queries.
+- [Laravel Pail](https://github.com/laravel/pail) - Tail and filter application logs in the terminal.
+- [Laravel Pulse](https://github.com/laravel/pulse) - Self-hosted dashboard for slow queries, slow jobs and busy users.
+- [Laravel Telescope](https://github.com/laravel/telescope) - Local debug assistant for requests, exceptions, queries and jobs.
+- [Ray](https://github.com/spatie/laravel-ray) - Send debug output to the Ray desktop app instead of dd().
+- [Sentry for Laravel](https://github.com/getsentry/sentry-laravel) - Error and performance monitoring with Sentry.
+
+## Performance
+
+- [FrankenPHP](https://frankenphp.dev) - Modern PHP application server written in Go, supported by Octane.
+- [Laravel Octane](https://github.com/laravel/octane) - Keep the app in memory with FrankenPHP, Swoole or RoadRunner.
+- [Laravel Response Cache](https://github.com/spatie/laravel-responsecache) - Cache full responses for pages that rarely change.
+
+## Utilities
+
+- [Laravel Folio](https://github.com/laravel/folio) - Page-based routing with Blade files.
+- [Laravel Pennant](https://github.com/laravel/pennant) - Feature flags for gradual rollouts and A/B tests.
+- [Laravel Prompts](https://github.com/laravel/prompts) - Beautiful, user-friendly forms for Artisan commands.
+- [Laravel Schedule Monitor](https://github.com/spatie/laravel-schedule-monitor) - Know when scheduled tasks fail or do not run.
 
 
 ## Contributing
