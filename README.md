@@ -2,7 +2,7 @@
 
 **A curated list of awesome Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else.**
 
-[![Links: 35](https://img.shields.io/badge/links-35-blue.svg)](#contents)
+[![Links: 46](https://img.shields.io/badge/links-46-blue.svg)](#contents)
 [![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs)
 [![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -18,6 +18,9 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 - [Starter Kits and Frontend](#starter-kits-and-frontend)
 - [Authentication and Authorization](#authentication-and-authorization)
 - [Database and Eloquent](#database-and-eloquent)
+- [APIs and HTTP](#apis-and-http)
+- [Queues and Real-Time](#queues-and-real-time)
+- [Search](#search)
 
 ## Admin Panels
 
@@ -65,6 +68,26 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 - [Laravel Sluggable](https://github.com/spatie/laravel-sluggable) - Create unique slugs for Eloquent models.
 - [Laravel Tags](https://github.com/spatie/laravel-tags) - Tags and taxonomies for any model, with translations.
 - [Migrations Generator](https://github.com/kitloong/laravel-migrations-generator) - Create migrations from an existing database, useful for legacy projects.
+
+## APIs and HTTP
+
+- [Laravel Fractal](https://github.com/spatie/laravel-fractal) - Transform API output with Fractal and a fluent interface.
+- [Saloon](https://github.com/saloonphp/saloon) - Build API integrations and SDKs with connectors, requests and mocking.
+- [Scramble](https://github.com/dedoc/scramble) - OpenAPI documentation from your code, without annotations.
+- [Scribe](https://github.com/knuckleswtf/scribe) - Human-friendly API documentation and Postman collections from your routes.
+
+## Queues and Real-Time
+
+- [Laravel Echo](https://github.com/laravel/echo) - JavaScript library for listening to broadcast events.
+- [Laravel Horizon](https://github.com/laravel/horizon) - Dashboard and code-driven configuration for Redis queues.
+- [Laravel Reverb](https://github.com/laravel/reverb) - First-party WebSocket server for real-time broadcasting.
+- [Pusher Channels](https://pusher.com/channels) - Hosted WebSockets service supported by Laravel broadcasting.
+
+## Search
+
+- [Laravel Scout](https://github.com/laravel/scout) - Full-text search for Eloquent with Algolia, Meilisearch, Typesense or the database.
+- [Meilisearch](https://github.com/meilisearch/meilisearch) - Fast open-source search engine with a first-party Scout driver.
+- [Typesense](https://github.com/typesense/typesense) - Open-source, typo-tolerant search engine supported by Scout.
 
 
 ## Contributing
