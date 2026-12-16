@@ -2,7 +2,7 @@
 
 **A curated list of awesome Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else.**
 
-[![Links: 15](https://img.shields.io/badge/links-15-blue.svg)](#contents)
+[![Links: 35](https://img.shields.io/badge/links-35-blue.svg)](#contents)
 [![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs)
 [![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -16,6 +16,8 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 
 - [Admin Panels](#admin-panels)
 - [Starter Kits and Frontend](#starter-kits-and-frontend)
+- [Authentication and Authorization](#authentication-and-authorization)
+- [Database and Eloquent](#database-and-eloquent)
 
 ## Admin Panels
 
@@ -37,6 +39,32 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 - [Volt](https://github.com/livewire/volt) - Single-file Livewire components with a functional API.
 - [Vue Starter Kit](https://github.com/laravel/vue-starter-kit) - Official starter kit with Inertia, Vue, TypeScript and Tailwind CSS.
 - [Ziggy](https://github.com/tighten/ziggy) - Use your Laravel named routes in JavaScript.
+
+## Authentication and Authorization
+
+- [Bouncer](https://github.com/JosephSilber/bouncer) - Roles and abilities for Eloquent models with a fluent API.
+- [JWT Auth](https://github.com/PHP-Open-Source-Saver/jwt-auth) - JSON Web Token authentication, a maintained fork of the original tymon/jwt-auth.
+- [Laravel Fortify](https://github.com/laravel/fortify) - Frontend-agnostic authentication backend with two-factor authentication.
+- [Laravel Passport](https://github.com/laravel/passport) - Full OAuth2 server for APIs that third parties consume.
+- [Laravel Permission](https://github.com/spatie/laravel-permission) - Roles and permissions stored in the database, by Spatie.
+- [Laravel Sanctum](https://github.com/laravel/sanctum) - Lightweight API tokens and cookie authentication for SPAs and mobile apps.
+- [Laravel Socialite](https://github.com/laravel/socialite) - OAuth login with Google, GitHub, Facebook, LinkedIn and more.
+- [Socialite Providers](https://github.com/SocialiteProviders/Providers) - Over a hundred community login providers for Socialite.
+
+## Database and Eloquent
+
+- [Eloquent Sortable](https://github.com/spatie/eloquent-sortable) - Sortable behaviour for Eloquent models.
+- [Laravel Activitylog](https://github.com/spatie/laravel-activitylog) - Log user actions and model changes to the database.
+- [Laravel Auditing](https://github.com/owen-it/laravel-auditing) - Track every change to Eloquent models for audits and history.
+- [Laravel Backup](https://github.com/spatie/laravel-backup) - Back up files and databases to any filesystem, with cleanup and monitoring.
+- [Laravel Data](https://github.com/spatie/laravel-data) - Typed data objects for requests, resources and TypeScript types.
+- [Laravel Excel](https://github.com/SpartnerNL/Laravel-Excel) - Import and export Excel and CSV files with queued chunking.
+- [Laravel Model States](https://github.com/spatie/laravel-model-states) - State pattern and allowed transitions for Eloquent models.
+- [Laravel Query Builder](https://github.com/spatie/laravel-query-builder) - Filter, sort and include relations from API query strings safely.
+- [Laravel Settings](https://github.com/spatie/laravel-settings) - Strongly typed application settings stored in the database.
+- [Laravel Sluggable](https://github.com/spatie/laravel-sluggable) - Create unique slugs for Eloquent models.
+- [Laravel Tags](https://github.com/spatie/laravel-tags) - Tags and taxonomies for any model, with translations.
+- [Migrations Generator](https://github.com/kitloong/laravel-migrations-generator) - Create migrations from an existing database, useful for legacy projects.
 
 
 ## Contributing
