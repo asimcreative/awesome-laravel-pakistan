@@ -2,7 +2,7 @@
 
 **A curated list of awesome Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else.**
 
-[![Links: 143](https://img.shields.io/badge/links-143-blue.svg)](#contents)
+[![Links: 155](https://img.shields.io/badge/links-155-blue.svg)](#contents)
 [![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs)
 [![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -40,6 +40,9 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
   - [Courses and Videos](#courses-and-videos)
   - [Blogs and News](#blogs-and-news)
   - [Learning in Pakistan](#learning-in-pakistan)
+- [Communities](#communities)
+  - [Global](#global)
+  - [Pakistan](#pakistan)
 
 ## Admin Panels
 
@@ -266,6 +269,26 @@ Integrate through each provider's official merchant API and sandbox. Always read
 - [Laravel Interview Guide](https://github.com/asimcreative/laravel-interview-guide) - Laravel and PHP interview questions with answers, junior to lead.
 - [NAVTTC](https://navttc.gov.pk) - National vocational and technical training programmes, including IT courses.
 - [Virtual University of Pakistan](https://www.vu.edu.pk) - Online public university with computer science programmes and free lectures.
+
+## Communities
+
+### Global
+
+- [Laracasts Forum](https://laracasts.com/discuss) - Active Q&A forum for Laravel and PHP questions.
+- [Laravel Discord](https://discord.gg/laravel) - Large community chat for help and discussion.
+- [Laravel Framework Discussions](https://github.com/laravel/framework/discussions) - Ideas and questions on the framework's GitHub repository.
+- [Laravel.io](https://laravel.io) - Community portal with a forum, articles and a code paste bin.
+- [r/laravel](https://www.reddit.com/r/laravel/) - Laravel community on Reddit, with a weekly help thread.
+- [r/PHP](https://www.reddit.com/r/PHP/) - News and discussion about the PHP language.
+
+### Pakistan
+
+- [GDG Islamabad](https://gdg.community.dev/gdg-islamabad/) - Google Developer Group in Islamabad with meetups and a yearly DevFest.
+- [GDG Kolachi](https://gdg.community.dev/gdg-kolachi/) - Google Developer Group in Karachi, organisers of DevFest Karachi.
+- [GDG Lahore](https://gdg.community.dev/gdg-lahore/) - Google Developer Group in Lahore with meetups and a yearly DevFest.
+- [Ignite](https://ignite.org.pk) - National Technology Fund supporting startups and tech programmes.
+- [P@SHA](https://www.pasha.org.pk) - Pakistan Software Houses Association for the IT industry.
+- [PSEB](https://www.pseb.org.pk) - Pakistan Software Export Board, with registration for IT companies and freelancers.
 
 
 ## Contributing
