@@ -2,7 +2,7 @@
 
 **A curated list of awesome Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else.**
 
-[![Links: 155](https://img.shields.io/badge/links-155-blue.svg)](#contents)
+[![Links: 166](https://img.shields.io/badge/links-166-blue.svg)](#contents)
 [![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs)
 [![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -43,6 +43,8 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 - [Communities](#communities)
   - [Global](#global)
   - [Pakistan](#pakistan)
+- [Events and Conferences](#events-and-conferences)
+- [Jobs and Freelancing](#jobs-and-freelancing)
 
 ## Admin Panels
 
@@ -290,6 +292,22 @@ Integrate through each provider's official merchant API and sandbox. Always read
 - [P@SHA](https://www.pasha.org.pk) - Pakistan Software Houses Association for the IT industry.
 - [PSEB](https://www.pseb.org.pk) - Pakistan Software Export Board, with registration for IT companies and freelancers.
 
+## Events and Conferences
+
+- [ITCN Asia](https://itcnasia.com) - Large IT and telecom exhibition held in Pakistan.
+- [Laracon AU](https://laracon.au) - Laravel conference in Australia, talks published online.
+- [Laracon EU](https://laracon.eu) - Laravel conference in Europe, talks published online.
+- [Laracon India](https://laracon.in) - Laravel conference in India, the closest Laracon for Pakistani developers.
+- [Laracon US](https://laracon.us) - The main yearly Laravel conference, where new releases are announced.
+
+## Jobs and Freelancing
+
+- [Fiverr](https://www.fiverr.com) - Gig marketplace widely used by Pakistani freelancers.
+- [LaraJobs](https://larajobs.com) - Job board for Laravel roles, many of them remote.
+- [Mustakbil](https://www.mustakbil.com) - Pakistani job portal with software development listings.
+- [Payoneer](https://www.payoneer.com) - Common way for Pakistani freelancers to receive payments from abroad.
+- [Rozee.pk](https://www.rozee.pk) - Large Pakistani job portal for developer jobs in all major cities.
+- [Upwork](https://www.upwork.com) - Freelance marketplace for long-term Laravel and PHP contracts.
 
 ## Contributing
 
