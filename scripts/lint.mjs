@@ -12,6 +12,11 @@ const HEADING = /^(?<hashes>#{2,4})\s+(?<text>.+?)\s*$/;
 const TOC_ENTRY = /^(?<indent>\s*)- \[(?<text>[^\]]+)\]\(#(?<anchor>[^)]+)\)\s*$/;
 const COUNT_BADGE = /img\.shields\.io\/badge\/links-(\d+)-/;
 
+// The maintainer's own projects are new, so they do not meet the inclusion rule
+// for the main sections. They may only appear in this clearly labelled section.
+export const MAINTAINER_SECTION = 'By the Maintainer';
+const MAINTAINER_URL = /^https:\/\/github\.com\/asimcreative\//i;
+
 /** GitHub-style heading slug. */
 export function slugify(text) {
   return text
@@ -158,6 +163,20 @@ export function checkList(markdown) {
     const next = sections[index + 1];
     if (!next || next.level <= section.level) report(section.line, `section "${section.title}" has no entries`);
   });
+
+  // The maintainer's own projects stay in their own section, and only there
+  for (const section of sections) {
+    const isMaintainerSection = section.title === MAINTAINER_SECTION;
+    for (const item of section.items) {
+      const ownProject = MAINTAINER_URL.test(item.url);
+      if (ownProject && !isMaintainerSection) {
+        report(item.line, `"${item.name}" is a project by the maintainer and belongs in "${MAINTAINER_SECTION}", not "${section.title}"`);
+      }
+      if (!ownProject && isMaintainerSection) {
+        report(item.line, `"${item.name}" is not a project by the maintainer, so it does not belong in "${MAINTAINER_SECTION}"`);
+      }
+    }
+  }
 
   // Duplicates across the whole list
   const seenUrls = new Map();

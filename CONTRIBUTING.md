@@ -13,6 +13,7 @@ Thanks for helping keep this list useful. Quality matters more than size here, s
 
 - Archived or abandoned packages, or packages replaced by a built-in Laravel feature.
 - Your own project if it is brand new and has no users yet. Give it a few months.
+- The maintainer's own projects follow the same rule. Until they qualify, they are listed only in the clearly labelled **By the Maintainer** section of the README, with no claim of production use. `npm test` fails if one of them appears anywhere else in the list.
 - Affiliate links, link shorteners, or links with tracking parameters.
 - Courses that promise guaranteed earnings.
 

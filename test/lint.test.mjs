@@ -140,6 +140,19 @@ test('reports empty sections but allows a parent with sub-sections', () => {
   assert.ok(checkList(empty).some((problem) => /"Search" has no entries/.test(problem)));
 });
 
+test("keeps the maintainer's own projects in their labelled section", () => {
+  const own = '- [Own Package](https://github.com/asimcreative/own-package) - New package by the maintainer.';
+  const misplaced = readme(VALID.replace('## Testing\n\n', `## Testing\n\n${own}\n`));
+  assert.ok(checkList(misplaced).some((problem) => /belongs in "By the Maintainer", not "Testing"/.test(problem)));
+
+  const toc = (markdown) => markdown.replace('- [Testing](#testing)', '- [Testing](#testing)\n- [By the Maintainer](#by-the-maintainer)');
+  const labelled = toc(readme(`${VALID}\n\n## By the Maintainer\n\nNew projects, no production claims.\n\n${own}`));
+  assert.deepEqual(checkList(labelled), []);
+
+  const stranger = toc(readme(`${VALID}\n\n## By the Maintainer\n\n- [Other](https://github.com/example/other) - Someone else's package.`));
+  assert.ok(checkList(stranger).some((problem) => /not a project by the maintainer/.test(problem)));
+});
+
 test('checks the links badge count', () => {
   const ok = readme(VALID, { badge: '![Links](https://img.shields.io/badge/links-3-blue.svg)' });
   assert.deepEqual(checkList(ok), []);

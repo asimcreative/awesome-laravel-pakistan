@@ -8,7 +8,7 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-Most "awesome Laravel" lists are huge and full of abandoned packages. This one is short on purpose: every entry is a real, maintained project that Laravel developers actually use in production, with a one-line note on why you would pick it. The Pakistan sections cover what global lists miss: local payment gateways, Pakistani validation and data packages, communities, events, job boards and free learning programmes.
+Most "awesome Laravel" lists are huge and full of abandoned packages. This one is short on purpose: every entry in the main sections is a well-known, maintained project, with a one-line note on why you would pick it. The Pakistan sections cover what global lists miss: local payment gateways, communities, events, job boards and free learning programmes. The maintainer's own projects are kept apart in [By the Maintainer](#by-the-maintainer), so they are never mixed in with the community picks.
 
 > **Tip:** Agar aap Laravel seekh rahe hain to pehle [Learning Resources](#learning-resources) dekhein, phir [Starter Kits and Frontend](#starter-kits-and-frontend) se apna pehla project shuru karein.
 
@@ -33,7 +33,6 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 - [Utilities](#utilities)
 - [Local Development](#local-development)
 - [Deployment and Hosting](#deployment-and-hosting)
-- [Made in Pakistan](#made-in-pakistan)
 - [Pakistan Payment Gateways](#pakistan-payment-gateways)
 - [Learning Resources](#learning-resources)
   - [Official and Reference](#official-and-reference)
@@ -45,6 +44,7 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
   - [Pakistan](#pakistan)
 - [Events and Conferences](#events-and-conferences)
 - [Jobs and Freelancing](#jobs-and-freelancing)
+- [By the Maintainer](#by-the-maintainer)
 
 ## Admin Panels
 
@@ -220,17 +220,6 @@ For selling to customers abroad. For payments inside Pakistan, see [Pakistan Pay
 - [Laravel Vapor](https://vapor.laravel.com) - Serverless deployment platform on AWS Lambda.
 - [Ploi](https://ploi.io) - Server management and deployments, an alternative to Forge.
 
-## Made in Pakistan
-
-Open-source packages for Pakistani data, formats and hosting.
-
-- [Laravel API Response](https://github.com/asimcreative/laravel-api-response) - One consistent JSON envelope for success, errors, validation and pagination.
-- [Laravel cPanel Deploy](https://github.com/asimcreative/laravel-cpanel-deploy) - Deploy Laravel to cPanel shared hosting with a safe script and templates.
-- [Laravel Pakistan Rules](https://github.com/asimcreative/laravel-pakistan-rules) - Validation rules for CNIC, mobile numbers, IBAN, NTN and postal codes, with Urdu messages.
-- [Pakistan Cities](https://github.com/asimcreative/pakistan-cities) - Provinces and cities as JSON, CSV and MySQL with Urdu names and a Laravel seeder.
-- [Pakistan Validators](https://github.com/asimcreative/pakistan-validators) - TypeScript validators for CNIC, mobile, IBAN and NTN for Laravel frontends.
-- [PKR Amount](https://github.com/asimcreative/pkr-amount) - Format rupee amounts with lakh and crore grouping and amount in words.
-
 ## Pakistan Payment Gateways
 
 Integrate through each provider's official merchant API and sandbox. Always read the current merchant terms first.
@@ -267,8 +256,6 @@ Integrate through each provider's official merchant API and sandbox. Always read
 ### Learning in Pakistan
 
 - [DigiSkills.pk](https://digiskills.pk) - Free online training in freelancing and digital skills, backed by the government.
-- [Freelancing Guide Pakistan](https://github.com/asimcreative/freelancing-guide-pakistan) - Profiles, proposals, pricing and payments for Pakistani developers.
-- [Laravel Interview Guide](https://github.com/asimcreative/laravel-interview-guide) - Laravel and PHP interview questions with answers, junior to lead.
 - [NAVTTC](https://navttc.gov.pk) - National vocational and technical training programmes, including IT courses.
 - [Virtual University of Pakistan](https://www.vu.edu.pk) - Online public university with computer science programmes and free lectures.
 
@@ -309,6 +296,19 @@ Integrate through each provider's official merchant API and sandbox. Always read
 - [Rozee.pk](https://www.rozee.pk) - Large Pakistani job portal for developer jobs in all major cities.
 - [Upwork](https://www.upwork.com) - Freelance marketplace for long-term Laravel and PHP contracts.
 
+## By the Maintainer
+
+Projects by the maintainer of this list, Asim Saleem. They are new (first published in December 2026) and do not meet the inclusion rule for the main sections yet: no claim is made that anyone uses them in production. They are listed here, clearly labelled, so you can judge them yourself.
+
+- [Freelancing Guide Pakistan](https://github.com/asimcreative/freelancing-guide-pakistan) - Profiles, proposals, pricing and payments for Pakistani developers.
+- [Laravel API Response](https://github.com/asimcreative/laravel-api-response) - One consistent JSON envelope for success, errors, validation and pagination.
+- [Laravel cPanel Deploy](https://github.com/asimcreative/laravel-cpanel-deploy) - Deploy Laravel to cPanel shared hosting with a safe script and templates.
+- [Laravel Interview Guide](https://github.com/asimcreative/laravel-interview-guide) - Laravel and PHP interview questions with answers, junior to lead.
+- [Laravel Pakistan Rules](https://github.com/asimcreative/laravel-pakistan-rules) - Validation rules for CNIC, mobile numbers, IBAN, NTN and postal codes, with Urdu messages.
+- [Pakistan Cities](https://github.com/asimcreative/pakistan-cities) - Provinces and cities as JSON, CSV and MySQL with Urdu names and a Laravel seeder.
+- [Pakistan Validators](https://github.com/asimcreative/pakistan-validators) - TypeScript validators for CNIC, mobile, IBAN and NTN for Laravel frontends.
+- [PKR Amount](https://github.com/asimcreative/pkr-amount) - Format rupee amounts with lakh and crore grouping and amount in words.
+
 ## Contributing
 
 Suggestions are welcome. Please read the [contribution guidelines](CONTRIBUTING.md) first. In short:
@@ -318,10 +318,11 @@ Suggestions are welcome. Please read the [contribution guidelines](CONTRIBUTING.
 - The project must be maintained (a release or meaningful commit in the last 12 months) and work with a currently supported Laravel version.
 - Paid products are fine if they are well known and genuinely useful; say so in the description.
 - Pakistani communities and events must have a public page that is active.
+- The maintainer's own projects go only in [By the Maintainer](#by-the-maintainer). They follow the same rules before they can move to a main section.
 
 ### How the list is checked
 
-`npm test` runs a small linter (no dependencies, Node 22+) that checks every entry's format, alphabetical order inside each section, duplicate links and names, the table of contents and the links badge. `npm run links` checks that every link still responds (needs internet access).
+`npm test` runs a small linter (no dependencies, Node 22+) that checks every entry's format, alphabetical order inside each section, duplicate links and names, the table of contents, the links badge, and that the maintainer's own projects appear only in their labelled section. `npm run links` checks that every link still responds (needs internet access).
 
 ```bash
 npm test
