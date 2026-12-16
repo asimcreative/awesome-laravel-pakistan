@@ -2,7 +2,7 @@
 
 **A curated list of awesome Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else.**
 
-[![Links: 115](https://img.shields.io/badge/links-115-blue.svg)](#contents)
+[![Links: 125](https://img.shields.io/badge/links-125-blue.svg)](#contents)
 [![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs)
 [![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -33,6 +33,8 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 - [Utilities](#utilities)
 - [Local Development](#local-development)
 - [Deployment and Hosting](#deployment-and-hosting)
+- [Made in Pakistan](#made-in-pakistan)
+- [Pakistan Payment Gateways](#pakistan-payment-gateways)
 
 ## Admin Panels
 
@@ -207,6 +209,26 @@ For selling to customers abroad. For payments inside Pakistan, see [Pakistan Pay
 - [Laravel Forge](https://laravel.com/forge) - Server provisioning and push-to-deploy on your own cloud servers.
 - [Laravel Vapor](https://vapor.laravel.com) - Serverless deployment platform on AWS Lambda.
 - [Ploi](https://ploi.io) - Server management and deployments, an alternative to Forge.
+
+## Made in Pakistan
+
+Open-source packages for Pakistani data, formats and hosting.
+
+- [Laravel API Response](https://github.com/asimcreative/laravel-api-response) - One consistent JSON envelope for success, errors, validation and pagination.
+- [Laravel cPanel Deploy](https://github.com/asimcreative/laravel-cpanel-deploy) - Deploy Laravel to cPanel shared hosting with a safe script and templates.
+- [Laravel Pakistan Rules](https://github.com/asimcreative/laravel-pakistan-rules) - Validation rules for CNIC, mobile numbers, IBAN, NTN and postal codes, with Urdu messages.
+- [Pakistan Cities](https://github.com/asimcreative/pakistan-cities) - Provinces and cities as JSON, CSV and MySQL with Urdu names and a Laravel seeder.
+- [Pakistan Validators](https://github.com/asimcreative/pakistan-validators) - TypeScript validators for CNIC, mobile, IBAN and NTN for Laravel frontends.
+- [PKR Amount](https://github.com/asimcreative/pkr-amount) - Format rupee amounts with lakh and crore grouping and amount in words.
+
+## Pakistan Payment Gateways
+
+Integrate through each provider's official merchant API and sandbox. Always read the current merchant terms first.
+
+- [Easypaisa](https://easypaisa.com.pk) - Mobile wallet with merchant and online payment services.
+- [JazzCash](https://www.jazzcash.com.pk) - Mobile wallet and payment gateway with a sandbox for developers.
+- [Raast](https://www.sbp.org.pk/dfs/Raast.html) - State Bank of Pakistan's instant payment system, useful background for bank transfers.
+- [Safepay](https://getsafepay.pk) - Pakistani payment gateway for card payments with developer APIs.
 
 
 ## Contributing
