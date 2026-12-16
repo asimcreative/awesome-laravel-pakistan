@@ -154,7 +154,7 @@ export function checkList(markdown) {
 
   // Empty sections: a section needs entries, or sub-sections that have entries
   sections.forEach((section, index) => {
-    if (section.items.length > 0) return;
+    if (section.items.length > 0 || section.stray.length > 0) return;
     const next = sections[index + 1];
     if (!next || next.level <= section.level) report(section.line, `section "${section.title}" has no entries`);
   });
