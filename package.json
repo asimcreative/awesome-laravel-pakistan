@@ -1,6 +1,6 @@
 {
   "name": "awesome-laravel-pakistan",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A curated list of Laravel packages, tools, learning resources and Pakistani developer communities, payment gateways and local packages for Laravel developers in Pakistan.",
   "private": true,
   "type": "module",

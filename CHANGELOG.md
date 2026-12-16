@@ -3,6 +3,17 @@
 All notable changes to this list are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 1.0.1 - 2026-12-16
+
+### Fixed
+
+- The maintainer's own projects (8 entries) were listed in "Made in Pakistan" and "Learning in Pakistan" as if they were established, production-used projects, which broke the list's own inclusion rule. They now sit in a separate, clearly labelled "By the Maintainer" section with no production claim, and the "Made in Pakistan" section is gone.
+- The README intro and CONTRIBUTING now state the same inclusion rule, including how the maintainer's own projects are handled.
+
+### Changed
+
+- `npm test` fails if a project by the maintainer appears outside "By the Maintainer", or if anything else is placed in that section.
+
 ## 1.0.0 - 2026-12-16
 
 ### Added
