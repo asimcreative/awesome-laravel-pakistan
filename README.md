@@ -1,0 +1,81 @@
+# Awesome Laravel Pakistan
+
+**A curated list of awesome Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else.**
+
+[![Links: 15](https://img.shields.io/badge/links-15-blue.svg)](#contents)
+[![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs)
+[![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
+Most "awesome Laravel" lists are huge and full of abandoned packages. This one is short on purpose: every entry is a real, maintained project that Laravel developers actually use in production, with a one-line note on why you would pick it. The Pakistan sections cover what global lists miss: local payment gateways, Pakistani validation and data packages, communities, events, job boards and free learning programmes.
+
+> **Tip:** Agar aap Laravel seekh rahe hain to pehle [Learning Resources](#learning-resources) dekhein, phir [Starter Kits and Frontend](#starter-kits-and-frontend) se apna pehla project shuru karein.
+
+## Contents
+
+- [Admin Panels](#admin-panels)
+- [Starter Kits and Frontend](#starter-kits-and-frontend)
+
+## Admin Panels
+
+- [Backpack for Laravel](https://github.com/Laravel-Backpack/CRUD) - Admin panel and CRUD builder with a free core and paid add-ons.
+- [Filament](https://github.com/filamentphp/filament) - Admin panels, forms, tables and dashboards built on Livewire and Tailwind CSS.
+- [Laravel Nova](https://nova.laravel.com) - Official paid admin panel from the Laravel team.
+- [MoonShine](https://github.com/moonshine-software/moonshine) - Open-source admin panel for building back offices quickly.
+- [Orchid](https://github.com/orchidsoftware/platform) - Platform for building admin panels and back-office applications.
+
+## Starter Kits and Frontend
+
+- [Blade Icons](https://github.com/blade-ui-kit/blade-icons) - Use popular SVG icon sets as Blade components.
+- [Flux](https://fluxui.dev) - Official UI component library for Livewire, with a free and a paid tier.
+- [Inertia.js](https://github.com/inertiajs/inertia-laravel) - Build single-page apps with React, Vue or Svelte without writing a separate API.
+- [Laravel Vite Plugin](https://github.com/laravel/vite-plugin) - Official Vite integration for bundling CSS and JavaScript.
+- [Livewire](https://github.com/livewire/livewire) - Full-stack framework for dynamic interfaces written in PHP and Blade.
+- [Livewire Starter Kit](https://github.com/laravel/livewire-starter-kit) - Official starter kit with authentication, Livewire and Flux.
+- [React Starter Kit](https://github.com/laravel/react-starter-kit) - Official starter kit with Inertia, React, TypeScript and Tailwind CSS.
+- [Volt](https://github.com/livewire/volt) - Single-file Livewire components with a functional API.
+- [Vue Starter Kit](https://github.com/laravel/vue-starter-kit) - Official starter kit with Inertia, Vue, TypeScript and Tailwind CSS.
+- [Ziggy](https://github.com/tighten/ziggy) - Use your Laravel named routes in JavaScript.
+
+
+## Contributing
+
+Suggestions are welcome. Please read the [contribution guidelines](CONTRIBUTING.md) first. In short:
+
+- One entry per pull request, in the right section, in **alphabetical order**.
+- Format: `- [Name](https://link) - Short description that ends with a period.`
+- The project must be maintained (a release or meaningful commit in the last 12 months) and work with a currently supported Laravel version.
+- Paid products are fine if they are well known and genuinely useful; say so in the description.
+- Pakistani communities and events must have a public page that is active.
+
+### How the list is checked
+
+`npm test` runs a small linter (no dependencies, Node 22+) that checks every entry's format, alphabetical order inside each section, duplicate links and names, the table of contents and the links badge. `npm run links` checks that every link still responds (needs internet access).
+
+```bash
+npm test
+npm run links
+```
+
+## FAQ
+
+**Why is Stripe listed if it does not support Pakistani businesses?**
+Many Pakistani developers build SaaS products for clients abroad, where Cashier with Stripe or Paddle is the standard choice. For payments inside Pakistan, see [Pakistan Payment Gateways](#pakistan-payment-gateways).
+
+**Why are some popular packages missing?**
+Packages that are archived, abandoned, or replaced by a built-in Laravel feature are left out on purpose. If you think something is missing, open an issue or a pull request.
+
+**Is this list only for Pakistani developers?**
+No. Everything outside the Pakistan sections is useful anywhere. The Pakistan sections are the extra layer that global lists do not cover.
+
+**Are the payment gateways endorsed?**
+No. They are listed so you know where to start. Always read the current merchant terms and API documentation of each provider.
+
+## License
+
+The list is released under the [MIT License](LICENSE). Project names and logos belong to their owners; this list is not affiliated with Laravel or any project listed.
+
+---
+
+Built by [Asim Saleem](https://www.asimsaleem.dev), a Laravel developer in Karachi. If this list helped you, a star on [GitHub](https://github.com/asimcreative/awesome-laravel-pakistan) helps other developers find it.
