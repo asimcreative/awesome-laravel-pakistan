@@ -2,7 +2,7 @@
 
 **A curated list of awesome Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else.**
 
-[![Links: 68](https://img.shields.io/badge/links-68-blue.svg)](#contents)
+[![Links: 80](https://img.shields.io/badge/links-80-blue.svg)](#contents)
 [![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs)
 [![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
@@ -26,6 +26,8 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 - [SEO](#seo)
 - [Security](#security)
 - [Localization](#localization)
+- [Testing](#testing)
+- [Code Quality](#code-quality)
 
 ## Admin Panels
 
@@ -132,6 +134,24 @@ For selling to customers abroad. For payments inside Pakistan, see [Pakistan Pay
 - [Laravel Lang](https://github.com/Laravel-Lang/lang) - Community translations of Laravel's validation, auth and pagination messages.
 - [Laravel Localization](https://github.com/mcamara/laravel-localization) - Locale prefixes in URLs, browser detection and translated routes.
 - [Laravel Translatable](https://github.com/spatie/laravel-translatable) - Store model translations, such as English and Urdu, as JSON.
+
+## Testing
+
+- [Faker](https://github.com/FakerPHP/Faker) - Fake data for model factories and seeders.
+- [Laravel Dusk](https://github.com/laravel/dusk) - Browser testing with ChromeDriver and an expressive API.
+- [Mockery](https://github.com/mockery/mockery) - Mock objects and test doubles for PHP.
+- [Orchestra Testbench](https://github.com/orchestral/testbench) - Test Laravel packages against a real application.
+- [ParaTest](https://github.com/paratestphp/paratest) - Run PHPUnit tests in parallel, used by artisan test --parallel.
+- [Pest](https://github.com/pestphp/pest) - Elegant testing framework with a first-class Laravel plugin.
+- [PHPUnit](https://github.com/sebastianbergmann/phpunit) - Standard testing framework for PHP and Laravel.
+
+## Code Quality
+
+- [Larastan](https://github.com/larastan/larastan) - PHPStan extension that understands Laravel's magic.
+- [Laravel Pint](https://github.com/laravel/pint) - Opinionated code style fixer built on PHP-CS-Fixer.
+- [Laravel Shift](https://laravelshift.com) - Paid service that automates upgrades between Laravel versions.
+- [PHP Insights](https://github.com/nunomaduro/phpinsights) - Code quality, complexity, architecture and style checks in the terminal.
+- [Rector Laravel](https://github.com/driftingly/rector-laravel) - Rector rules for automated Laravel upgrades and refactoring.
 
 
 ## Contributing
