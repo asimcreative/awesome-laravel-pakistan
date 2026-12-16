@@ -21,6 +21,7 @@
     "resources"
   ],
   "scripts": {
+    "links": "node scripts/check-links.mjs",
     "lint": "node scripts/check.mjs",
     "test": "node --test && node scripts/check.mjs"
   },
