@@ -2,6 +2,7 @@
 
 **A curated list of awesome Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else.**
 
+[![CI](https://github.com/asimcreative/awesome-laravel-pakistan/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/awesome-laravel-pakistan/actions/workflows/ci.yml)
 [![Links: 166](https://img.shields.io/badge/links-166-blue.svg)](#contents)
 [![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs)
 [![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked)
