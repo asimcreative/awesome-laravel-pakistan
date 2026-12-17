@@ -1,13 +1,8 @@
-# Awesome Laravel Pakistan
+# Awesome Laravel Pakistan: curated Laravel packages, tools and Pakistani developer resources
 
-**A curated list of awesome Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else.**
+Awesome Laravel Pakistan is a free, open-source curated list of maintained Laravel packages, tools and learning resources, plus Pakistani developer communities, events, job boards and payment gateways, for Laravel and PHP developers in Pakistan and everywhere else. It is maintained by [Muhammad Asim Saleem](https://www.asimsaleem.dev).
 
-[![CI](https://github.com/asimcreative/awesome-laravel-pakistan/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/awesome-laravel-pakistan/actions/workflows/ci.yml)
-[![Links: 166](https://img.shields.io/badge/links-166-blue.svg)](#contents)
-[![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs)
-[![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked)
-[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+[![CI](https://github.com/asimcreative/awesome-laravel-pakistan/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/awesome-laravel-pakistan/actions/workflows/ci.yml) [![Links: 166](https://img.shields.io/badge/links-166-blue.svg)](#contents) [![Laravel 12 and 13](https://img.shields.io/badge/Laravel-12%20%7C%2013-FF2D20.svg?logo=laravel&logoColor=white)](https://laravel.com/docs) [![List checked](https://img.shields.io/badge/list-linted-success.svg)](#how-the-list-is-checked) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE) [![PRs welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 Most "awesome Laravel" lists are huge and full of abandoned packages. This one is short on purpose: every entry in the main sections is a well-known, maintained project, with a one-line note on why you would pick it. The Pakistan sections cover what global lists miss: local payment gateways, communities, events, job boards and free learning programmes. The maintainer's own projects are kept apart in [By the Maintainer](#by-the-maintainer), so they are never mixed in with the community picks.
 
@@ -332,16 +327,28 @@ npm run links
 
 ## FAQ
 
-**Why is Stripe listed if it does not support Pakistani businesses?**
+### Which Laravel packages should I start with?
+
+Start with [Learning Resources](#learning-resources), then pick a starter kit from [Starter Kits and Frontend](#starter-kits-and-frontend) for your first project. Every entry in the main sections is a well-known, maintained project with a one-line note on why you would pick it.
+
+### What does a package need to be listed?
+
+It must be maintained (a release or meaningful commit in the last 12 months) and work with a currently supported Laravel version. Packages that are archived, abandoned or replaced by a built-in Laravel feature are left out on purpose.
+
+### Which payment gateways can a Laravel app use in Pakistan?
+
+The [Pakistan Payment Gateways](#pakistan-payment-gateways) section lists Easypaisa, JazzCash and Safepay, plus Raast as background for bank transfers. Integrate through each provider's official merchant API and sandbox, and read the current merchant terms first.
+
+### Why is Stripe listed if it does not support Pakistani businesses?
+
 Many Pakistani developers build SaaS products for clients abroad, where Cashier with Stripe or Paddle is the standard choice. For payments inside Pakistan, see [Pakistan Payment Gateways](#pakistan-payment-gateways).
 
-**Why are some popular packages missing?**
-Packages that are archived, abandoned, or replaced by a built-in Laravel feature are left out on purpose. If you think something is missing, open an issue or a pull request.
+### Is this list only for Pakistani developers?
 
-**Is this list only for Pakistani developers?**
 No. Everything outside the Pakistan sections is useful anywhere. The Pakistan sections are the extra layer that global lists do not cover.
 
-**Are the payment gateways endorsed?**
+### Are the payment gateways endorsed?
+
 No. They are listed so you know where to start. Always read the current merchant terms and API documentation of each provider.
 
 ## License
