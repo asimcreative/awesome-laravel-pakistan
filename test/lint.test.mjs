@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { checkList, compareNames, movedRepo, normalizeUrl, parseList, slugify, summarize } from '../scripts/lint.mjs';
+import { checkList, compareNames, linkProblems, movedRepo, normalizeUrl, parseList, slugify, summarize } from '../scripts/lint.mjs';
 
 /** Builds a small README with the given list body. */
 function readme(body, { badge = '' } = {}) {
@@ -180,6 +180,24 @@ test('movedRepo reports renamed or transferred GitHub repositories only', () => 
   assert.equal(movedRepo(old, 'https://github.com/Barryvdh/Laravel-Debugbar'), null);
   assert.equal(movedRepo('https://laracon.us', 'https://laravel.com/laracon'), null);
   assert.equal(movedRepo(old, undefined), null);
+});
+
+test('reports link shorteners and tracking or affiliate parameters', () => {
+  const cases = [
+    ['https://bit.ly/3abc', /link shortener bit\.ly/],
+    ['https://www.tinyurl.com/abc', /link shortener tinyurl\.com/],
+    ['https://pestphp.com/?utm_source=list&utm_medium=web', /parameters \(utm_source, utm_medium\)/],
+    ['https://pestphp.com/?ref=someone', /parameters \(ref\)/],
+  ];
+  for (const [url, expected] of cases) {
+    const problems = checkList(readme(VALID.replace('https://github.com/pestphp/pest', url)));
+    assert.equal(problems.length, 1, `${url} -> ${problems.join('; ')}`);
+    assert.match(problems[0], expected);
+  }
+  // Query strings that select the page itself are fine.
+  assert.deepEqual(linkProblems('https://marketplace.visualstudio.com/items?itemName=laravel.vscode-laravel'), []);
+  assert.deepEqual(linkProblems('https://github.com/laravel/framework'), []);
+  assert.deepEqual(linkProblems('https://'), ['is not a valid URL']);
 });
 
 test('the real README passes', async () => {

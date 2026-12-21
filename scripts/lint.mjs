@@ -50,6 +50,25 @@ export function movedRepo(url, finalUrl) {
   return from && to && from.toLowerCase() !== to.toLowerCase() ? `https://github.com/${to}` : null;
 }
 
+const TRACKING_PARAM = /^(utm_\w+|ref|referrer|aff|affiliate|affid|fbclid|gclid|msclkid|igshid|mc_cid|mc_eid)$/i;
+const SHORTENERS = new Set(['bit.ly', 'tinyurl.com', 't.co', 'goo.gl', 'ow.ly', 'is.gd', 'buff.ly', 'cutt.ly', 'rb.gy', 'rebrand.ly', 'shorturl.at', 'tiny.cc', 't.ly']);
+
+/** Problems with a link that hides its target or tracks the reader. */
+export function linkProblems(url) {
+  let parsed;
+  try {
+    parsed = new URL(url);
+  } catch {
+    return ['is not a valid URL'];
+  }
+  const problems = [];
+  const host = parsed.hostname.replace(/^www\./, '');
+  if (SHORTENERS.has(host)) problems.push(`uses the link shortener ${host}; link to the real page`);
+  const tracking = [...new Set(parsed.searchParams.keys())].filter((name) => TRACKING_PARAM.test(name));
+  if (tracking.length > 0) problems.push(`has tracking or affiliate parameters (${tracking.join(', ')}); remove them`);
+  return problems;
+}
+
 /** Sort key for an entry name: case-insensitive, ignores a leading "The ". */
 export function sortKey(name) {
   return name.replace(/^the\s+/i, '').toLowerCase();
@@ -145,6 +164,7 @@ export function checkList(markdown) {
     }
     for (const item of section.items) {
       if (!item.url.startsWith('https://')) report(item.line, `"${item.name}" must use an https:// URL`);
+      for (const problem of linkProblems(item.url)) report(item.line, `"${item.name}" ${problem}`);
       if (item.name !== item.name.trim()) report(item.line, `"${item.name}" has spaces around the name`);
       if (!/^[A-Z0-9]/.test(item.desc)) report(item.line, `"${item.name}" description must start with a capital letter or digit`);
       if (!/\.$/.test(item.desc)) report(item.line, `"${item.name}" description must end with a period`);
