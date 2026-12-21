@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { checkList, compareNames, normalizeUrl, parseList, slugify, summarize } from '../scripts/lint.mjs';
+import { checkList, compareNames, movedRepo, normalizeUrl, parseList, slugify, summarize } from '../scripts/lint.mjs';
 
 /** Builds a small README with the given list body. */
 function readme(body, { badge = '' } = {}) {
@@ -170,6 +170,16 @@ test('helpers: slugify, normalizeUrl and summarize', () => {
   assert.equal(slugify('Learning (Urdu)'), 'learning-urdu');
   assert.equal(normalizeUrl('https://www.Example.com/Path/'), 'example.com/path');
   assert.deepEqual(summarize(readme(VALID)), { sections: 2, total: 3 });
+});
+
+test('movedRepo reports renamed or transferred GitHub repositories only', () => {
+  const old = 'https://github.com/barryvdh/laravel-debugbar';
+  assert.equal(movedRepo(old, 'https://github.com/fruitcake/laravel-debugbar'), 'https://github.com/fruitcake/laravel-debugbar');
+  assert.equal(movedRepo('https://github.com/old/repo/discussions', 'https://github.com/new/repo/discussions'), 'https://github.com/new/repo');
+  assert.equal(movedRepo(old, old), null);
+  assert.equal(movedRepo(old, 'https://github.com/Barryvdh/Laravel-Debugbar'), null);
+  assert.equal(movedRepo('https://laracon.us', 'https://laravel.com/laracon'), null);
+  assert.equal(movedRepo(old, undefined), null);
 });
 
 test('the real README passes', async () => {

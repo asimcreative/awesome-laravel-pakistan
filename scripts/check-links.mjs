@@ -6,13 +6,15 @@
 // - 401, 403 and 429 are reported as warnings: many big sites block scripts.
 // - Incomplete TLS certificate chains are warnings too: browsers repair them,
 //   Node does not.
+// - GitHub repositories that were renamed or transferred are warnings that
+//   show the new address, because entries must use the canonical link.
 // - Network errors are retried once, then anything else (404, 410, 5xx, DNS
 //   errors, timeouts) fails.
 
 import { readFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
-import { parseList } from './lint.mjs';
+import { movedRepo, parseList } from './lint.mjs';
 
 const root = fileURLToPath(new URL('..', import.meta.url));
 const target = process.argv[2] ?? join(root, 'README.md');
@@ -36,7 +38,7 @@ async function probeOnce(url) {
       if (method === 'GET') await response.body?.cancel();
       // Some servers reject HEAD; retry those with GET.
       if (method === 'HEAD' && (response.status === 405 || response.status === 404 || response.status >= 500)) continue;
-      return { status: response.status };
+      return { status: response.status, moved: movedRepo(url, response.url) };
     } catch (error) {
       if (method === 'GET') return { status: 0, error: error.name === 'TimeoutError' ? 'timeout' : error.cause?.code ?? error.message };
     }
@@ -62,11 +64,13 @@ async function worker() {
 }
 await Promise.all(Array.from({ length: CONCURRENCY }, worker));
 
-const isWarning = ({ status, error }) => BLOCKED.includes(status) || TLS_CHAIN.has(error);
+const isWarning = ({ status, error, moved }) => BLOCKED.includes(status) || TLS_CHAIN.has(error) || (moved && status < 400);
 const warnings = results.filter(isWarning);
 const failures = results.filter((result) => !isWarning(result) && (result.status === 0 || result.status >= 400));
 
-for (const { entry, status, error } of warnings) console.warn(`warn  ${status || error} line ${entry.line} ${entry.name}: ${entry.url}`);
+for (const { entry, status, error, moved } of warnings) {
+  console.warn(`warn  ${status || error} line ${entry.line} ${entry.name}: ${entry.url}${moved ? ` moved to ${moved}` : ''}`);
+}
 for (const { entry, status, error } of failures) console.error(`FAIL  ${status || error} line ${entry.line} ${entry.name}: ${entry.url}`);
 
 console.log(`${results.length} links checked: ${results.length - warnings.length - failures.length} ok, ${warnings.length} warnings, ${failures.length} failed.`);
