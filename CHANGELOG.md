@@ -2,6 +2,16 @@
 
 All notable changes to this list are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## Unreleased
+
+### Fixed
+
+- Blade Icons and Laravel Debugbar moved to new GitHub owners (`driesvints/blade-icons`, `fruitcake/laravel-debugbar`). Their entries now use the canonical address instead of relying on GitHub's redirect.
+
+### Added
+
+- `npm run links` warns when a listed GitHub repository was renamed or transferred and shows its new address.
+
 ## 1.0.1 - 2026-12-16
 
 ### Fixed

@@ -52,7 +52,7 @@ Most "awesome Laravel" lists are huge and full of abandoned packages. This one i
 
 ## Starter Kits and Frontend
 
-- [Blade Icons](https://github.com/blade-ui-kit/blade-icons) - Use popular SVG icon sets as Blade components.
+- [Blade Icons](https://github.com/driesvints/blade-icons) - Use popular SVG icon sets as Blade components.
 - [Flux](https://fluxui.dev) - Official UI component library for Livewire, with a free and a paid tier.
 - [Inertia.js](https://github.com/inertiajs/inertia-laravel) - Build single-page apps with React, Vue or Svelte without writing a separate API.
 - [Laravel Vite Plugin](https://github.com/laravel/vite-plugin) - Official Vite integration for bundling CSS and JavaScript.
@@ -170,7 +170,7 @@ For selling to customers abroad. For payments inside Pakistan, see [Pakistan Pay
 
 - [Clockwork](https://github.com/itsgoingd/clockwork) - Browser dev tools for requests, queries, events and a timeline.
 - [Flare](https://flareapp.io) - Error tracking for Laravel from the makers of Ignition.
-- [Laravel Debugbar](https://github.com/barryvdh/laravel-debugbar) - Debug toolbar with queries, views, routes and timing.
+- [Laravel Debugbar](https://github.com/fruitcake/laravel-debugbar) - Debug toolbar with queries, views, routes and timing.
 - [Laravel Health](https://github.com/spatie/laravel-health) - Monitor disk space, database, queues, scheduler and more.
 - [Laravel Nightwatch](https://laravel.com/nightwatch) - Official hosted monitoring for requests, jobs, exceptions and queries.
 - [Laravel Pail](https://github.com/laravel/pail) - Tail and filter application logs in the terminal.
@@ -318,7 +318,7 @@ Suggestions are welcome. Please read the [contribution guidelines](CONTRIBUTING.
 
 ### How the list is checked
 
-`npm test` runs a small linter (no dependencies, Node 22+) that checks every entry's format, alphabetical order inside each section, duplicate links and names, the table of contents, the links badge, and that the maintainer's own projects appear only in their labelled section. `npm run links` checks that every link still responds (needs internet access).
+`npm test` runs a small linter (no dependencies, Node 22+) that checks every entry's format, alphabetical order inside each section, duplicate links and names, the table of contents, the links badge, and that the maintainer's own projects appear only in their labelled section. `npm run links` checks that every link still responds and points out GitHub repositories that have moved (needs internet access).
 
 ```bash
 npm test

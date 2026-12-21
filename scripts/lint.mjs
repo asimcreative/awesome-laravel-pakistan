@@ -39,6 +39,17 @@ export function normalizeUrl(url) {
   }
 }
 
+/**
+ * GitHub redirects a renamed or transferred repository to its new address, so
+ * the old link keeps working until someone else takes the old name. Returns
+ * the new address when `finalUrl` is a different repository than `url`, or null.
+ */
+export function movedRepo(url, finalUrl) {
+  const repo = (value) => value.match(/^https:\/\/github\.com\/([^/?#]+\/[^/?#]+)/i)?.[1];
+  const [from, to] = [repo(url), repo(finalUrl ?? '')];
+  return from && to && from.toLowerCase() !== to.toLowerCase() ? `https://github.com/${to}` : null;
+}
+
 /** Sort key for an entry name: case-insensitive, ignores a leading "The ". */
 export function sortKey(name) {
   return name.replace(/^the\s+/i, '').toLowerCase();
