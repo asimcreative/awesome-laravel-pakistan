@@ -31,7 +31,7 @@ Thanks for helping keep this list useful. Quality matters more than size here, s
 ## Before you open a pull request
 
 ```bash
-npm test         # format, alphabetical order, duplicates, table of contents, links badge
+npm test         # format, alphabetical order, duplicates, tracking parameters, table of contents, links badge
 npm run links    # checks that every link responds (needs internet access)
 ```
 

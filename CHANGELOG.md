@@ -10,6 +10,7 @@ All notable changes to this list are documented in this file. The format follows
 
 ### Added
 
+- `npm test` rejects link shorteners and links with tracking or affiliate parameters (`utm_source`, `ref` and similar). CONTRIBUTING already ruled them out, but nothing checked it.
 - `npm run links` warns when a listed GitHub repository was renamed or transferred and shows its new address.
 
 ## 1.0.1 - 2026-12-16

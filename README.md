@@ -318,7 +318,7 @@ Suggestions are welcome. Please read the [contribution guidelines](CONTRIBUTING.
 
 ### How the list is checked
 
-`npm test` runs a small linter (no dependencies, Node 22+) that checks every entry's format, alphabetical order inside each section, duplicate links and names, the table of contents, the links badge, and that the maintainer's own projects appear only in their labelled section. `npm run links` checks that every link still responds and points out GitHub repositories that have moved (needs internet access).
+`npm test` runs a small linter (no dependencies, Node 22+) that checks every entry's format, alphabetical order inside each section, duplicate links and names, link shorteners and tracking parameters, the table of contents, the links badge, and that the maintainer's own projects appear only in their labelled section. `npm run links` checks that every link still responds and points out GitHub repositories that have moved (needs internet access).
 
 ```bash
 npm test
