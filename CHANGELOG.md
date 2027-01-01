@@ -2,6 +2,12 @@
 
 All notable changes to this list are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## Unreleased
+
+### Fixed
+
+- `npm test` only recognised the maintainer's projects by a `github.com/asimcreative/` address, so a `www.github.com` link, a live demo on `asimcreative.github.io` or a page on `asimsaleem.dev` could be added to a main section. They now have to be in "By the Maintainer" too.
+
 ## 1.1.0 - 2026-12-21
 
 ### Fixed

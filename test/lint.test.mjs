@@ -153,6 +153,23 @@ test("keeps the maintainer's own projects in their labelled section", () => {
   assert.ok(checkList(stranger).some((problem) => /not a project by the maintainer/.test(problem)));
 });
 
+test("treats the maintainer's www GitHub links and own sites as own projects", () => {
+  const urls = [
+    'https://www.github.com/asimcreative/own-package',
+    'https://asimcreative.github.io/own-demo/',
+    'https://www.asimsaleem.dev',
+  ];
+  for (const url of urls) {
+    const markdown = readme(VALID.replace('## Testing\n\n', `## Testing\n\n- [Own Project](${url}) - New project.\n`));
+    const problems = checkList(markdown);
+    assert.equal(problems.length, 1, `${url} -> ${problems.join('; ')}`);
+    assert.match(problems[0], /belongs in "By the Maintainer"/);
+  }
+  // A look-alike address belongs to someone else.
+  const other = readme(VALID.replace('## Testing\n\n', '## Testing\n\n- [Other](https://asimsaleem.dev.example.com) - Not ours.\n'));
+  assert.deepEqual(checkList(other), []);
+});
+
 test('checks the links badge count', () => {
   const ok = readme(VALID, { badge: '![Links](https://img.shields.io/badge/links-3-blue.svg)' });
   assert.deepEqual(checkList(ok), []);

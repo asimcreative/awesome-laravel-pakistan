@@ -15,7 +15,7 @@ const COUNT_BADGE = /img\.shields\.io\/badge\/links-(\d+)-/;
 // The maintainer's own projects are new, so they do not meet the inclusion rule
 // for the main sections. They may only appear in this clearly labelled section.
 export const MAINTAINER_SECTION = 'By the Maintainer';
-const MAINTAINER_URL = /^https:\/\/github\.com\/asimcreative\//i;
+const MAINTAINER_URL = /^https:\/\/(?:(?:www\.)?github\.com\/asimcreative|asimcreative\.github\.io|(?:www\.)?asimsaleem\.dev)(?:[/?#]|$)/i;
 
 /** GitHub-style heading slug. */
 export function slugify(text) {
